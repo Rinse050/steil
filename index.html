@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steil: help and privacy</title>
+<meta name="description" content="Help, contact and privacy policy for Steil, the ski tracker for iPhone that shows your day on the real mountain in 3D.">
+<style>
+:root { color-scheme: light dark; --text: #10131f; --muted: #5a6075; --bg: #f4f2ee; --card: #ffffff; --line: #e3dfd7; --accent: #c2410c; }
+@media (prefers-color-scheme: dark) { :root { --text: #f3f1ec; --muted: #a3a8bb; --bg: #07080d; --card: #11131c; --line: #232736; --accent: #ff9a4d; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.58 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+.top { position: relative; background: #0b1030 center/cover no-repeat url(top.jpg); color: #fff; }
+.top::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(7,9,28,.5), rgba(7,9,28,.12) 60%, rgba(7,9,28,.35)); }
+.top div { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; padding: 72px 22px 150px; }
+.top h1 { margin: 0; font-size: clamp(44px, 9vw, 72px); font-weight: 300; font-stretch: expanded; letter-spacing: -.03em; line-height: 1; }
+.top p { margin: 14px 0 0; font-size: 19px; opacity: .92; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 26px; }
+nav a { color: #fff; }
+main { max-width: 760px; margin: 0 auto; padding: 0 22px 72px; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 10px 26px 26px; margin-top: 26px; }
+main section:first-child { margin-top: -74px; position: relative; z-index: 2; }
+h2 { font-size: 24px; margin: 26px 0 8px; font-weight: 600; letter-spacing: -.01em; }
+h3 { font-size: 17px; margin: 22px 0 4px; }
+p { margin: 8px 0; }
+.muted { color: var(--muted); }
+a { color: var(--accent); }
+a:focus-visible, nav a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; }
+footer { color: var(--muted); font-size: 14px; margin-top: 28px; }
+</style>
+</head>
+<body>
+<header class="top"><div>
+<h1>Steil</h1>
+<p>Your ski day, on the real mountain<br><span lang="nl">Je skidag, op de echte berg</span></p>
+<nav aria-label="Page"><a href="#en">Help</a><a href="#privacy">Privacy policy</a><a href="#nl" lang="nl">Hulp</a><a href="#privacy-nl" lang="nl">Privacybeleid</a></nav>
+</div></header>
+<main>
+<section id="en" lang="en">
+<h2>Help and contact</h2>
+<p>Got a question, a problem or an idea? Email <a href="mailto:plannie.support@gmail.com?subject=Steil">plannie.support@gmail.com</a> with “Steil” in the subject. You'll usually hear back within a few days.</p>
+<h3>How do I start?</h3>
+<p>Tap Start in the morning, before your first lift, and put your phone in your pocket. Steil finds every run and every lift by itself. You don't have to pause for lunch. At the end of the day, hold the stop button for a moment.</p>
+<h3>I'm not on the slopes. Can I still try Steil?</h3>
+<p>Yes. On the first screen, tap “Open a .fit or .gpx file” and choose a ski day from Garmin, Suunto, Polar, Strava or another app. If you don't have one, use this <a href="sample-day.gpx" download>made-up ski day in Zermatt</a>.</p>
+<h3>My top speed is lower than in another app.</h3>
+<p>Steil only counts a speed when you hold it for two seconds, and when you lost enough height for it. So a GPS spike doesn't count.</p>
+<h3>How much battery does a day take?</h3>
+<p>GPS uses the most power, so it's only on while you go down. On lifts and at lunch the barometer keeps watch. Allow Motion & Fitness for that, or GPS has to stay on all day. If your battery drops below the limit you choose in Settings, Steil stops by itself, so you can still call someone.</p>
+<h3>There's no 3D mountain.</h3>
+<p>The mountain is fetched once, and after that it works without internet. Wi-Fi is best for that. When Low Data Mode is on, Steil doesn't fetch anything by itself. Open the day or the area yourself then.</p>
+<h3>How do I choose how sharp the mountain is?</h3>
+<p>Go to Maps, touch and hold a ski area and choose Normal or Maximum. Swipe an area aside to remove it.</p>
+<h3>A lift is shown as open, but it's closed.</h3>
+<p>The ski areas say what's open themselves, a few times a day. Tap the lift and choose “Is closed”, and your way goes around it. The signs and barriers on the mountain always come first.</p>
+<h3>How do I save my film?</h3>
+<p>Open your day or holiday, tap Share, choose Film and tap “Save to Photos”. Keep Steil open while it makes the film.</p>
+<h3>I'm getting a new iPhone.</h3>
+<p>Your days are in your iPhone's backup. Restore that, and they're back. You can also export a single day as GPX.</p>
+</section>
+<section id="privacy" lang="en">
+<h2>Privacy policy</h2>
+
+<p class="muted">Updated 26 December 2026</p>
+<h3>In short</h3>
+<p>Steil has no account, no ads and no tracking, and its maker gets to see nothing about you. Your ski days are on your iPhone. Only to draw a mountain and to know the weather does Steil ask open services for something, and they only hear which region it's about.</p>
+<h3>Your location</h3>
+<p>Steil uses your location while you record, also when your phone is in your pocket, and for a moment when you open the map. Your speed, your runs and your way are worked out from it on your iPhone itself. Your track isn't sent anywhere. As soon as your day stops, location goes off.</p>
+<h3>Motion and barometer</h3>
+<p>Steil reads the barometer to measure your height and to notice that you're on a lift. That stays on your iPhone.</p>
+<h3>What does go to the internet</h3>
+<ul>
+<li><strong>The mountain.</strong> Heights and woods come from Mapterhorn, Terrain Tiles (on Amazon's servers) and ESA WorldCover (Amazon too). They hear which pieces of the map Steil needs. If a place isn't on the map inside the app, Steil asks public OpenStreetMap servers for the pistes of that region.</li>
+<li><strong>The weather of your day.</strong> Open-Meteo gets the region, rounded to a few kilometres, the date and a height. Open-Meteo keeps such requests in a log for up to 90 days, without knowing who they're from.</li>
+<li><strong>What's open.</strong> When you look at the map of a ski area, Steil fetches the list of that area from LiftRadar or from Ski Run Scraper (on GitHub).</li>
+<li><strong>The name of the village.</strong> For that, Steil asks Apple Maps about one point at the bottom of your lowest run.</li>
+</ul>
+<p>As with any website, such a service also sees your IP address. Steil sends no name, no identifier of your device and no cookies.</p>
+<h3>Apple Health</h3>
+<p>Only if you turn it on, Steil saves each ski day as a workout with your route in Apple Health. Steil reads nothing from Health, and doesn't use it for anything else.</p>
+<h3>Photos and sharing</h3>
+<p>Films and pictures are made on your iPhone. Steil only adds them to your photos when you ask for it, and can't see your other photos. If you put a sticker on a photo of your own, that photo stays on your iPhone. What you share only goes to the app or person you choose.</p>
+<h3>Keeping and deleting</h3>
+<p>Your days are on your iPhone and in your own backup. You can delete a day on the page of that day. If you delete Steil, all your days are gone.</p>
+<h3>Contact</h3>
+<p>Questions about privacy? Email <a href="mailto:plannie.support@gmail.com?subject=Steil%20privacy">plannie.support@gmail.com</a>.</p>
+
+</section>
+<section id="nl" lang="nl">
+<h2>Hulp en contact</h2>
+<p>Heb je een vraag, loop je ergens tegenaan of heb je een idee? Mail naar <a href="mailto:plannie.support@gmail.com?subject=Steil">plannie.support@gmail.com</a> en zet ‘Steil’ in het onderwerp. Je krijgt meestal binnen een paar dagen antwoord.</p>
+<h3>Hoe begin ik?</h3>
+<p>Tik 's ochtends op Start, voor je eerste lift, en stop je telefoon in je zak. Steil vindt elke afdaling en elke lift zelf. Voor de lunch hoef je niet te pauzeren. Aan het eind van de dag houd je de stopknop even vast.</p>
+<h3>Ik ben niet op de piste. Kan ik Steil toch proberen?</h3>
+<p>Ja. Tik op het beginscherm op ‘Open een .fit of .gpx’ en kies een skidag van Garmin, Suunto, Polar, Strava of een andere app. Heb je er geen, gebruik dan deze <a href="sample-day.gpx" download>verzonnen skidag in Zermatt</a>.</p>
+<h3>Mijn topsnelheid is lager dan in een andere app.</h3>
+<p>Steil telt een snelheid pas als je hem twee seconden volhoudt, en alleen als je er genoeg hoogte voor verloor. Een uitschieter van GPS telt dus niet mee.</p>
+<h3>Hoeveel batterij kost een dag?</h3>
+<p>GPS verbruikt het meest, dus die staat alleen aan als je daalt. In de lift en bij de lunch let de barometer op. Sta daarvoor ‘Beweging en conditie’ toe, anders moet GPS de hele dag aan blijven. Zakt je batterij onder de grens die je bij Instellingen kiest, dan stopt Steil zelf, zodat je nog iemand kunt bellen.</p>
+<h3>Er komt geen 3D-berg.</h3>
+<p>De berg wordt één keer opgehaald, daarna werkt hij zonder internet. Doe dat het liefst via wifi. Staat de lage datamodus van je iPhone aan, dan haalt Steil niets vanzelf op. Open de dag of het gebied dan zelf.</p>
+<h3>Hoe kies ik hoe scherp de berg is?</h3>
+<p>Ga naar Kaarten, houd een skigebied ingedrukt en kies Normaal of Maximaal. Opzij schuiven haalt een gebied weg.</p>
+<h3>Een lift staat op open, maar hij is dicht.</h3>
+<p>Wat open is melden de skigebieden zelf, een paar keer per dag. Tik de lift aan en kies ‘Is dicht’, dan gaat je route eromheen. De borden en afzettingen op de berg gaan altijd voor.</p>
+<h3>Hoe bewaar ik mijn film?</h3>
+<p>Open je dag of vakantie, tik op Deel, kies Film en tik op ‘Bewaar in Foto's’. Houd Steil open terwijl de film wordt gemaakt.</p>
+<h3>Ik krijg een nieuwe iPhone.</h3>
+<p>Je dagen zitten in de reservekopie van je iPhone. Zet je die terug, dan staan ze er weer. Een losse dag kun je ook exporteren als GPX.</p>
+</section>
+<section id="privacy-nl" lang="nl">
+<h2>Privacybeleid</h2>
+
+<p class="muted">Bijgewerkt op 26 december 2026</p>
+<h3>Kort gezegd</h3>
+<p>Steil heeft geen account, geen reclame en geen tracking, en de maker krijgt niets van je te zien. Je skidagen staan op je iPhone. Alleen om een berg te tekenen en het weer te weten vraagt Steil iets aan open diensten, en die horen dan alleen om welke streek het gaat.</p>
+<h3>Je locatie</h3>
+<p>Steil gebruikt je locatie tijdens het opnemen, ook als je telefoon in je zak zit, en even als je de kaart opent. Daarmee worden je snelheid, je afdalingen en je route op je iPhone zelf uitgerekend. Je spoor gaat nergens heen. Zodra je dag stopt, gaat de locatie uit.</p>
+<h3>Beweging en barometer</h3>
+<p>Steil leest de barometer om je hoogte te meten en te merken dat je in een lift zit. Dat blijft op je iPhone.</p>
+<h3>Wat er wel naar internet gaat</h3>
+<ul>
+<li><strong>De berg.</strong> Hoogtes en bossen komen van Mapterhorn, Terrain Tiles (op servers van Amazon) en ESA WorldCover (ook Amazon). Die krijgen te horen welke stukken kaart Steil nodig heeft. Ligt een plek niet in de kaart van de app, dan vraagt Steil de pistes van die streek aan openbare OpenStreetMap-servers.</li>
+<li><strong>Het weer van je dag.</strong> Open-Meteo krijgt de streek, afgerond op een paar kilometer, de datum en een hoogte. Open-Meteo bewaart zulke vragen hooguit 90 dagen in een logboek, zonder te weten van wie ze zijn.</li>
+<li><strong>Wat er open is.</strong> Bekijk je de kaart van een skigebied, dan haalt Steil de lijst van dat gebied op bij LiftRadar of bij Ski Run Scraper (op GitHub).</li>
+<li><strong>De naam van het dorp.</strong> Daarvoor vraagt Steil Apple Kaarten naar één punt onderaan je laagste afdaling.</li>
+</ul>
+<p>Zoals bij elke website ziet zo'n dienst ook je IP-adres. Steil stuurt geen naam, geen kenmerk van je toestel en geen cookies mee.</p>
+<h3>Apple Gezondheid</h3>
+<p>Alleen als je dat aanzet, bewaart Steil elke skidag als work-out met je route in Apple Gezondheid. Steil leest niets uit Gezondheid, en gebruikt het nergens anders voor.</p>
+<h3>Foto's en delen</h3>
+<p>Films en plaatjes worden op je iPhone gemaakt. Steil zet ze alleen in je foto's als jij dat vraagt, en ziet je andere foto's niet. Zet je een sticker op een eigen foto, dan blijft die foto op je iPhone. Wat je deelt, gaat alleen naar de app of persoon die jij kiest.</p>
+<h3>Bewaren en verwijderen</h3>
+<p>Je dagen staan op je iPhone en in je eigen reservekopie. Je kunt een dag verwijderen op de pagina van die dag. Verwijder je Steil, dan zijn al je dagen weg.</p>
+<h3>Contact</h3>
+<p>Vragen over privacy? Mail naar <a href="mailto:plannie.support@gmail.com?subject=Steil%20privacy">plannie.support@gmail.com</a>.</p>
+
+</section>
+<footer>
+<p>Maps © OpenStreetMap contributors and OpenSkiMap.org (ODbL). Heights: Mapterhorn. Woods: ESA WorldCover. Weather: Open-Meteo.com. Open lifts: LiftRadar and Ski Run Scraper.<br>© 2026 Rinse de Vries</p>
+</footer>
+</main>
+</body>
+</html>
